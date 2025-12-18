@@ -1,0 +1,76 @@
+﻿using System;
+
+namespace CalculatorApp
+{
+    class Program
+    {
+        static double A = 0;
+        static double B = 0;
+
+        static void Main(string[] args)
+        {
+            bool exit = false;
+
+            while (!exit)
+            {
+                Console.Clear();
+                Console.WriteLine("=== Калькулятор ===");
+                Console.WriteLine($"A = {A}");
+                Console.WriteLine($"B = {B}");
+                Console.WriteLine();
+                Console.WriteLine("1. Ввести А");
+                Console.WriteLine("2. Ввести В");
+                Console.WriteLine("3. Сложение (+)");
+                Console.WriteLine("4. Вычитание (-)");
+                Console.WriteLine("5. Умножение (*)");
+                Console.WriteLine("6. Деление (/)");
+                Console.WriteLine("0. Выход");
+                Console.Write("Выберите операцию: ");
+
+                string choice = Console.ReadLine();
+
+                switch (choice)
+                {
+                    case "1":
+                        Console.Write("Введите значение A: ");
+                        if (double.TryParse(Console.ReadLine(), out double newA))
+                            A = newA;
+                        else
+                            Console.WriteLine("Неверный формат числа!");
+                        break;
+                    case "2":
+                        Console.Write("Введите значение B: ");
+                        if (double.TryParse(Console.ReadLine(), out double newB))
+                            B = newB;
+                        else
+                            Console.WriteLine("Неверный формат числа!");
+                        break;
+                    case "3":
+                        Console.WriteLine("Функция сложения пока не реализована");
+                        break;
+                    case "4":
+                        Console.WriteLine("Функция вычитания пока не реализована");
+                        break;
+                    case "5":
+                        Console.WriteLine("Функция умножения пока не реализована");
+                        break;
+                    case "6":
+                        Console.WriteLine("Функция деления пока не реализована");
+                        break;
+                    case "0":
+                        exit = true;
+                        break;
+                    default:
+                        Console.WriteLine("Неверный выбор!");
+                        break;
+                }
+
+                if (!exit)
+                {
+                    Console.WriteLine("Нажмите любую клавишу для продолжения...");
+                    Console.ReadKey();
+                }
+            }
+        }
+    }
+}
