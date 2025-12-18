@@ -68,7 +68,7 @@ namespace CalculatorApp
                         Console.WriteLine($"{A} - {B} = {A - B}");
                         break;
                     case "5":
-                        Console.WriteLine("Функция умножения пока не реализована");
+                        Console.WriteLine($"{A} * {B} = {A * B}");
                         break;
                     case "6":
                         Console.WriteLine("Функция деления пока не реализована");
