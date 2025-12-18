@@ -33,10 +33,16 @@ namespace CalculatorApp
                 {
                     case "1":
                         Console.Write("Введите значение A: ");
-                        if (double.TryParse(Console.ReadLine(), out double newA))
+                        string inputA = Console.ReadLine();
+                        if (double.TryParse(inputA, out double newA))
+                        {
                             A = newA;
+                            Console.WriteLine($"Значение A успешно установлено: {A}");
+                        }
                         else
-                            Console.WriteLine("Неверный формат числа!");
+                        {
+                            Console.WriteLine("Ошибка: введите корректное число!");
+                        }
                         break;
                     case "2":
                         Console.Write("Введите значение B: ");
