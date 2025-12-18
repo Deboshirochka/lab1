@@ -40,10 +40,19 @@ namespace CalculatorApp
                         break;
                     case "2":
                         Console.Write("Введите значение B: ");
-                        if (double.TryParse(Console.ReadLine(), out double newB))
+                        string inputB = Console.ReadLine();
+                        inputB = inputB.Replace(',', '.');
+
+                        if (double.TryParse(inputB, out double newB))
+                        {
                             B = newB;
+                            Console.WriteLine($"Установлено B = {B}");
+                        }
                         else
-                            Console.WriteLine("Неверный формат числа!");
+                        {
+                            Console.WriteLine("Ошибка: введите число!");
+                            Console.WriteLine($"B осталось = {B}");
+                        }
                         break;
                     case "3":
                         Console.WriteLine("Функция сложения пока не реализована");
