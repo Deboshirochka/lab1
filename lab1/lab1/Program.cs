@@ -55,7 +55,14 @@ namespace CalculatorApp
                         Console.WriteLine("Функция умножения пока не реализована");
                         break;
                     case "6":
-                        Console.WriteLine("Функция деления пока не реализована");
+                        if (B != 0)
+                        {
+                            Console.WriteLine($"{A} / {B} = {A / B}");
+                        }
+                        else
+                        {
+                            Console.WriteLine("Ошибка: деление на ноль!");
+                        }
                         break;
                     case "0":
                         exit = true;
