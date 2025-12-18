@@ -49,7 +49,7 @@ namespace CalculatorApp
                         Console.WriteLine("Функция сложения пока не реализована");
                         break;
                     case "4":
-                        Console.WriteLine("Функция вычитания пока не реализована");
+                        Console.WriteLine($"{A} - {B} = {A - B}");
                         break;
                     case "5":
                         Console.WriteLine("Функция умножения пока не реализована");
