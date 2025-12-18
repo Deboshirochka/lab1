@@ -61,7 +61,8 @@ namespace CalculatorApp
                         }
                         break;
                     case "3":
-                        Console.WriteLine("Функция сложения пока не реализована");
+                        double result = A + B;
+                        Console.WriteLine($"{A} + {B} = {result}");
                         break;
                     case "4":
                         Console.WriteLine("Функция вычитания пока не реализована");
